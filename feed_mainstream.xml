@@ -1,229 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Top Journals - 生态/进化/保护/环境 灵感源</title><link>https://github.com/</link><description>基于 DeepSeek API 自动筛选的生态、进化、保护与环境科学顶级研究文献</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>zh-CN</language><lastBuildDate>Mon, 23 Nov 2026 06:26:04 +0000</lastBuildDate><item><title>[4分][AAAS: Science: Table of Contents] 极端高温迫使更多人留在室内，呼吸道感染可能增加</title><link>https://www.science.org/doi/abs/10.1126/science.ael4936?af=R</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.ael4936?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Respiratory infections could increase as extreme heat forces more people indoors&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;极端高温迫使更多人留在室内，呼吸道感染可能增加&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Science, Volume 394, Issue 6820, Page 175-175, October 2026.&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究将极端高温这一全球变化驱动因子与人类呼吸道传染病传播风险联系起来，揭示了气候变暖通过改变人类室内聚集行为而间接影响疾病生态学的路径。对宏观生态学与保护科学而言，它提示气候变化对物种（包括人类）行为、栖息地利用及种间互作（病原传播）的级联效应，值得在野生动物疫病生态与保护实践中类比检验。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael4936?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 气候政策忽视了遗留垃圾填埋场带来的风险</title><link>https://www.science.org/doi/abs/10.1126/science.aem1978?af=R</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem1978?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Climate policies neglect risks posed by legacy landfills&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;气候政策忽视了遗留垃圾填埋场带来的风险&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Science, Volume 394, Issue 6820, Page 176-176, October 2026.&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究指出气候政策在评估温室气体排放与长期环境风险时，系统性地忽略了遗留垃圾填埋场的潜在贡献，这对全球变化与保护科学中的政策制定与风险评估具有直接警示价值。它提示宏观生态学与保护实践需要将人为遗留污染源纳入生态系统弹性与气候适应框架，避免政策盲区导致不可逆的生态后果。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem1978?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 中国垃圾填埋场开采需审慎治理以平衡效益与风险</title><link>https://www.science.org/doi/abs/10.1126/science.ael3115?af=R</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.ael3115?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Careful governance is needed to balance the benefits and risks of landfill mining in China&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;中国垃圾填埋场开采需审慎治理以平衡效益与风险&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Science, Volume 394, Issue 6820, Page 175-176, October 2026.&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究聚焦垃圾填埋场开采这一人为干扰活动对生态系统的影响，属于全球变化与保护科学范畴。其核心价值在于揭示治理政策如何平衡资源回收效益与环境污染风险，为宏观生态学中的人为干扰评估、生态系统弹性及保护优先区规划提供了政策与实践层面的启示。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael3115?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 气候变化重塑全球汞循环</title><link>https://www.science.org/doi/abs/10.1126/science.aeh7034?af=R</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aeh7034?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Climate change reshapes the global mercury cycle&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;气候变化重塑全球汞循环&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Science, Volume 394, Issue 6820, Page 168-169, October 2026.&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究从全球尺度揭示气候变化对汞生物地球化学循环的驱动机制，有助于理解污染物在生态系统间的迁移与累积规律，为全球变化背景下污染物生态风险评价和保护政策制定提供宏观生态学依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeh7034?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 过去千年古记录揭示东太平洋ENSO近期增强</title><link>https://www.science.org/doi/abs/10.1126/science.ady2660?af=R</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.ady2660?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Recent strengthening of eastern Pacific ENSO in the last millennium paleorecord&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;过去千年古记录揭示东太平洋ENSO近期增强&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Science, Volume 394, Issue 6820, Page 192-196, October 2026.&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究利用古气候代用记录重建过去千年东太平洋ENSO变率，揭示近期增强趋势，为理解全球变暖背景下ENSO行为变化提供关键历史基线。对宏观生态学而言，ENSO是驱动海洋与陆地生态系统年际波动、物种分布与群落动态的全球性气候强迫，其长期变率直接影响生物地理格局与生态系统弹性评估。该成果有助于保护科学中预测极端气候事件对物种和生态系统的影响。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ady2660?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 海洋雪黏度调控微生物降解与海洋碳汇</title><link>https://www.science.org/doi/abs/10.1126/science.adx4170?af=R</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.adx4170?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Marine snow viscosity regulates microbial degradation and the ocean carbon sink&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;海洋雪黏度调控微生物降解与海洋碳汇&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Science, Volume 394, Issue 6820, Page 202-206, October 2026.&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究揭示了海洋雪黏度这一物理性状如何通过调控微生物降解效率影响海洋碳汇，将颗粒物物理特性与微生物群落功能及全球碳循环联系起来，对理解海洋生态系统碳通量调控机制和全球变化背景下的碳汇预测具有重要价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.adx4170?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 瓶颈中的信息：从法属波利尼西亚到拉帕努伊和夏威夷的嵌套奠基者效应</title><link>https://www.science.org/doi/abs/10.1126/science.aec7662?af=R</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aec7662?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Message in a bottleneck: Nested founder effects from French Polynesia to Rapa Nui and Hawaiʻi&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;瓶颈中的信息：从法属波利尼西亚到拉帕努伊和夏威夷的嵌套奠基者效应&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Science, Volume 394, Issue 6820, Page 216-221, October 2026.&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究通过嵌套奠基者效应揭示了人类跨太平洋扩张中的种群瓶颈与迁徙路径，为理解生物地理学中的隔离分化、历史遗留效应以及种群遗传结构提供了宏观尺度案例。其方法可启发保护生物学中濒危物种的种群恢复与遗传多样性管理策略。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aec7662?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 南极冬季海冰出现前所未有的空洞</title><link>https://www.nature.com/articles/d41586-026-03160-6</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03160-6"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Unprecedented hole opened up in Antarctic winter sea ice&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;南极冬季海冰出现前所未有的空洞&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 06 October 2026; doi:10.1038/d41586-026-03160-6 ‘Rivers in the sky’ helped to keep an expanse of water roughly as big as Portugal ice-free.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表，2026年10月6日；doi:10.1038/d41586-026-03160-6 “天空中的河流”帮助维持了一片面积与葡萄牙大致相当的无冰水域。&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
-            &lt;p&gt;该研究揭示了大气河等中尺度气候过程对南极冬季海冰范围与海洋生态系统结构的调控作用，为理解全球变化下极地生态系统的弹性与转折点提供了关键证据。其发现有助于评估海冰退缩对南极生物地理格局、物种分布及保护管理策略的深远影响。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03160-6</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 大堡礁在正在发展的超级厄尔尼诺现象中需要特别关注</title><link>https://www.nature.com/articles/d41586-026-03174-0</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03174-0"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;The Great Barrier Reef requires special attention in the developing super El Niño&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;大堡礁在正在发展的超级厄尔尼诺现象中需要特别关注&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 06 October 2026; doi:10.1038/d41586-026-03174-0 The Great Barrier Reef requires special attention in the developing super El Niño&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该文聚焦全球变化背景下大堡礁这一关键生态系统的保护需求，直接关联气候变暖与人为干扰对生态系统弹性/转折点的影响，属于全球变化与保护科学的核心议题。其价值在于呼吁在超级厄尔尼诺发展期对珊瑚礁生态系统给予特殊监测与保护优先关注，为宏观生态学中的保护优先区规划和生态系统响应研究提供政策与科学启示。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03174-0</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 侏罗纪哺乳形动物游泳者与哺乳动物咽部的演化转变</title><link>https://www.nature.com/articles/s41586-026-11107-0</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11107-0"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;A Jurassic mammaliaform swimmer and transformation of the mammalian pharynx&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;侏罗纪哺乳形动物游泳者与哺乳动物咽部的演化转变&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 07 October 2026; doi:10.1038/s41586-026-11107-0 A swimming and water-foraging mammaliaform, Megacauda sungei gen. et sp. nov., had a lifestyle analogous to the extant platypus, and was capable of mammal-like swallowing and suckling.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表：doi:10.1038/s41586-026-11107-0 一种会游泳且在水体中觅食的哺乳形动物新属新种 Megacauda sungei，其生活方式与现生鸭嘴兽类似，并具备类似哺乳动物的吞咽和吮吸能力。&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究通过侏罗纪哺乳形动物化石揭示了早期哺乳动物咽部结构与吞咽、吮吸功能的宏观演化转变，为理解哺乳动物关键表型适应（摄食与呼吸解耦）的演化时间与生态背景提供了关键证据。其将形态功能与水生觅食生态位结合的分析框架，对宏观演化与行为生态学中表型适应及生态位分化研究具有直接启发价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11107-0</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 澳大利亚当前野火危机与殖民时期土地利用变化相关</title><link>https://www.nature.com/articles/s41586-026-11097-z</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11097-z"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Australia’s current wildfire crisis linked to colonial land-use change&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;澳大利亚当前野火危机与殖民时期土地利用变化相关&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 07 October 2026; doi:10.1038/s41586-026-11097-z A 1,000-year lake-sediment record from southeastern Australia shows that colonial disruption of Indigenous cultural burning transformed open woodland into dense, flammable forest, priming the landscape for today’s climate-driven wildfires.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表，2026年10月7日；doi:10.1038/s41586-026-11097-z。来自澳大利亚东南部的一千年湖泊沉积记录显示，殖民时期对原住民文化性用火的破坏，将开阔林地转变为密集、易燃的森林，使景观为当今气候驱动的野火埋下隐患。&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
-            &lt;p&gt;该研究通过千年古生态记录揭示了历史土地利用与火 regime 的长期遗留效应，为理解生态系统弹性、人为干扰与气候变化的交互作用提供了关键证据。它直接服务于全球变化与保护科学，强调原住民文化用火在降低野火风险中的生态功能，对景观管理、保护优先区规划和生态系统转折点预警具有重要启示。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11097-z</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 英国殖民后澳大利亚丛林大火为何愈演愈烈——原因在此</title><link>https://www.nature.com/articles/d41586-026-03184-y</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03184-y"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Australia’s bush fires got worse after British colonization — this is why&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;英国殖民后澳大利亚丛林大火为何愈演愈烈——原因在此&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-03184-y The suppression of Indigenous burning practices probably spurred the growth of flammable forests.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表，2026年10月7日；doi:10.1038/d41586-026-03184-y。对原住民烧荒实践的压制可能助长了易燃森林的扩张。&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
-            &lt;p&gt;该研究从历史生态学与保护科学视角，揭示了殖民时期对原住民火管理制度的压制如何改变景观结构与火 regime，导致易燃森林扩张和灾难性野火加剧。这为理解人类干扰下的生态系统弹性、传统生态知识在火管理中的作用以及全球变化背景下的保护实践提供了关键宏观生态学证据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03184-y</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 追踪古人类迁徙的肠道微生物</title><link>https://www.nature.com/articles/d41586-026-02969-5</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-02969-5"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Gut microbes that trace ancient human journeys&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;追踪古人类迁徙的肠道微生物&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-02969-5 The Indigenous African Hadza and South American Tsimane share gut microorganisms that shed light on human dispersals and microbial losses in industrialized societies.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表，2026年10月7日；doi:10.1038/d41586-026-02969-5。非洲原住民哈扎人与南美齐马内人共享肠道微生物，这些微生物为人类扩散以及工业化社会中微生物丧失提供了线索。&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究从宿主-微生物群落层面揭示人类迁徙历史与工业化导致的微生物多样性丧失，为宏观生态学中生物地理格局、共生群落构建及保护科学中微生物多样性保护提供了跨学科证据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-02969-5</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 木质“毯子”被部署在北极永久冻土上以减少碳排放</title><link>https://www.nature.com/articles/d41586-026-03045-8</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03045-8"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Woody ‘blankets’ are being deployed on Arctic permafrost to reduce carbon emissions&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;木质“毯子”被部署在北极永久冻土上以减少碳排放&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 08 October 2026; doi:10.1038/d41586-026-03045-8 A start-up company is testing whether stabilizing areas of rapidly eroding permafrost can prevent greenhouse-gas emissions.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》，在线发表：2026年10月8日；doi:10.1038/d41586-026-03045-8 一家初创公司正在测试，稳定快速侵蚀的永久冻土区域能否阻止温室气体排放。&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究关注全球变化背景下永久冻土退化与温室气体排放的减缓实践，属于保护科学与生态系统管理的中宏观尺度应用。其价值在于探索通过工程干预（木质覆盖）提升退化冻土生态系统的稳定性，为气候变暖下的生态系统弹性与碳循环调控提供了可检验的保护策略。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03045-8</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 一项窥见未来亚马逊的实验——以影像呈现</title><link>https://www.nature.com/articles/d41586-026-02909-3</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-02909-3"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;An experiment to glimpse the future Amazon — in pictures&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;一项窥见未来亚马逊的实验——以影像呈现&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 09 October 2026; doi:10.1038/d41586-026-02909-3 David Lapola is testing a big climate-science unknown: how will the forest cope as atmospheric carbon dioxide continues to rise?&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表：2026年10月9日；doi:10.1038/d41586-026-02909-3。David Lapola正在检验一个重大的气候科学未知问题：随着大气二氧化碳浓度持续上升，森林将如何应对？&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究聚焦亚马逊森林对大气二氧化碳持续升高的响应，属于全球变化生态学与生态系统弹性/转折点研究的核心议题，对理解热带森林在未来气候情景下的适应与保护具有直接价值。其大规模原位CO2富集实验可为预测群落结构、碳汇功能及生态系统稳定性变化提供关键宏观生态学证据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-02909-3</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 黑猩猩和大猩猩的大脑随年龄增长而抵抗萎缩——与人类大脑不同</title><link>https://www.nature.com/articles/d41586-026-03158-0</link><description>
-            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03158-0"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
-            &lt;p&gt;Chimp and gorilla brains resist weight loss with age — unlike human brains&lt;/p&gt;
-            &lt;h3&gt;【中文标题】&lt;/h3&gt;
-            &lt;p&gt;黑猩猩和大猩猩的大脑随年龄增长而抵抗萎缩——与人类大脑不同&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 09 October 2026; doi:10.1038/d41586-026-03158-0 The relatively short lifespans of non-human great apes might explain why their brain mass is maintained in later life&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表，2026年10月9日；doi:10.1038/d41586-026-03158-0。非人大型猿类相对较短的生命周期或许可以解释为何它们的大脑质量在晚年仍能得以维持。&lt;/p&gt;
-            &lt;hr/&gt;
-            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
-            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
-            &lt;p&gt;该研究从宏观演化与比较视角揭示了灵长类大脑衰老模式的种间差异，为理解人类长寿与神经退行性变化的演化代价提供了关键线索。其发现将生命周期策略、脑维持机制与物种保护需求联系起来，提示在保护大型猿类时需关注其晚年认知与生态适应能力。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03158-0</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 扭转自然丧失，须改变其驱动因素</title><link>https://www.science.org/doi/abs/10.1126/science.aen0122?af=R</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Top Journals - 生态/进化/保护/环境 灵感源</title><link>https://github.com/</link><description>基于 DeepSeek API 自动筛选的生态、进化、保护与环境科学顶级研究文献</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>zh-CN</language><lastBuildDate>Mon, 30 Nov 2026 06:55:04 +0000</lastBuildDate><item><title>[5分][AAAS: Science: Table of Contents] 扭转自然丧失，须改变其驱动因素</title><link>https://www.science.org/doi/abs/10.1126/science.aen0122?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aen0122?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -237,7 +13,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该文立足全球变化与保护科学，聚焦自然丧失的根本驱动机制，为保护优先区规划与生态系统弹性研究提供政策导向的宏观视角，对理解人为干扰下的生物多样性危机与保护实践具有直接启发价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen0122?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] “超级”厄尔尼诺现象推动生态系统影响研究</title><link>https://www.science.org/doi/abs/10.1126/science.aen2357?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen0122?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] “超级”厄尔尼诺现象推动生态系统影响研究</title><link>https://www.science.org/doi/abs/10.1126/science.aen2357?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aen2357?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -251,7 +27,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该报道聚焦极端厄尔尼诺事件对生态系统的影响，属于全球变化生态学与保护科学的核心议题，有助于理解气候极端事件如何驱动群落结构、生态系统弹性与转折点变化，并为大尺度生态监测与保护优先区规划提供科学依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen2357?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 优先关注《公海条约》中的新污染物</title><link>https://www.science.org/doi/abs/10.1126/science.aem0511?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen2357?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 优先关注《公海条约》中的新污染物</title><link>https://www.science.org/doi/abs/10.1126/science.aem0511?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem0511?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -265,7 +41,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该文聚焦《公海条约》（BBNJ协定）框架下新污染物（CECs）的治理优先序，属于全球变化与保护科学中的保护政策与优先区规划议题。其价值在于将污染物监测与风险评估纳入公海生物多样性保护的国际治理机制，为宏观保护规划与跨境监测技术（如eDNA、生物监测）的政策衔接提供明确切入点。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem0511?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 中国的授粉政策必须超越管理蜜蜂的视野</title><link>https://www.science.org/doi/abs/10.1126/science.ael5505?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem0511?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 中国的授粉政策必须超越管理蜜蜂的视野</title><link>https://www.science.org/doi/abs/10.1126/science.ael5505?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.ael5505?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -279,7 +55,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该政策评论指出仅依赖管理蜜蜂不足以保障农业授粉安全，强调野生传粉者群落多样性、生态系统服务与保护政策的协同，对全球变化下的传粉者保护科学与农业可持续性政策设计具有直接指导价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael5505?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 将塑料问题明确纳入《公海条约》的考量</title><link>https://www.science.org/doi/abs/10.1126/science.ael5669?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael5505?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 将塑料问题明确纳入《公海条约》的考量</title><link>https://www.science.org/doi/abs/10.1126/science.ael5669?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.ael5669?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -293,7 +69,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该文聚焦《公海条约》（BBNJ协定）下海洋塑料污染治理的制度设计，属于全球变化与保护科学中的国际保护政策与海洋生态系统管理议题，对保护优先区规划、跨境海洋治理及人为干扰的生态风险评估具有直接政策启示。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael5669?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 风使鸟类飞行更省力</title><link>https://www.science.org/doi/abs/10.1126/science.ael9047?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael5669?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 风使鸟类飞行更省力</title><link>https://www.science.org/doi/abs/10.1126/science.ael9047?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.ael9047?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -307,7 +83,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究探讨风场条件如何影响鸟类飞行能量成本，属于动物行为学与移动生态学范畴，对理解鸟类迁徙策略、栖息地选择及气候变化下飞行能量收支具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael9047?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 气流重新定义野外空中运输的成本</title><link>https://www.science.org/doi/abs/10.1126/science.aee6550?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael9047?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 气流重新定义野外空中运输的成本</title><link>https://www.science.org/doi/abs/10.1126/science.aee6550?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aee6550?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -321,7 +97,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究从宏观生态与行为生态学视角，揭示大气气流结构如何塑造飞行生物的移动能量成本与运动策略，为理解动物迁徙、觅食移动生态学及表型适应提供机制性框架；同时可为气候变化背景下气流格局改变对飞行物种分布与保护的影响评估提供关键依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aee6550?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 深海生命仍未从BP漏油事件中恢复</title><link>https://www.science.org/doi/abs/10.1126/science.aen4284?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aee6550?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 深海生命仍未从BP漏油事件中恢复</title><link>https://www.science.org/doi/abs/10.1126/science.aen4284?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aen4284?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -335,7 +111,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究聚焦重大人为干扰（深水地平线漏油）后深海生态系统的长期响应与恢复轨迹，直接关联全球变化与保护科学中的生态系统弹性、转折点及人为干扰效应等核心问题。其价值在于揭示深海群落对大规模扰动的滞后恢复动态，为深海保护优先区规划与长期监测（如eDNA、水下视频）提供宏观生态学依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen4284?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 印度需要一项树木保护计划</title><link>https://www.science.org/doi/abs/10.1126/science.ael9835?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen4284?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 印度需要一项树木保护计划</title><link>https://www.science.org/doi/abs/10.1126/science.ael9835?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.ael9835?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -349,7 +125,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该文属于保护科学范畴，聚焦国家尺度的树木保护规划与政策实践，直接呼应保护优先区规划与全球变化下的人为干扰议题。其价值在于提示宏观生态学者将物种分布与多样性数据转化为可操作的国家保护策略，并关注植物多样性保护在政策层面的缺口。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael9835?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 下一个冰期已经来临又过去了吗？</title><link>https://www.science.org/doi/abs/10.1126/science.aem3295?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael9835?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 下一个冰期已经来临又过去了吗？</title><link>https://www.science.org/doi/abs/10.1126/science.aem3295?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem3295?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -363,7 +139,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究探讨冰期旋回与气候系统转折点问题，直接关联古气候历史遗留效应与全球变化科学，对理解大尺度气候-生态系统响应、预测未来气候临界点及生物地理格局的历史成因具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem3295?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[3分][AAAS: Science: Table of Contents] 鸟类大脑的认知能力</title><link>https://www.science.org/doi/abs/10.1126/science.aem0341?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem3295?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[3分][AAAS: Science: Table of Contents] 鸟类大脑的认知能力</title><link>https://www.science.org/doi/abs/10.1126/science.aem0341?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem0341?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -377,7 +153,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 3 / 5&lt;/p&gt;
             &lt;p&gt;该研究聚焦鸟类认知能力的神经与行为基础，属于动物行为学与行为生态学范畴，可为理解认知表型在觅食、群体决策与栖息地选择等宏观行为生态过程中的适应意义提供线索，并启发将认知性状纳入表型适应与保护实践（如圈养繁育、再引入个体行为筛选）的讨论。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem0341?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 鸟类大脑的超快速决策</title><link>https://www.science.org/doi/abs/10.1126/science.aed6459?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem0341?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 鸟类大脑的超快速决策</title><link>https://www.science.org/doi/abs/10.1126/science.aed6459?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aed6459?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -391,7 +167,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究聚焦鸟类在极短时间内完成决策的神经与行为机制，属于动物行为学与行为生态学中的决策与认知研究范畴，有助于理解个体在觅食、避敌等生态情境下的快速行为权衡及其适应性意义，并为比较不同类群的决策速度与生态位关系提供切入点。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aed6459?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 保护全球陆生脊椎动物免受未来海平面上升的影响</title><link>https://www.science.org/doi/abs/10.1126/science.aed5772?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aed6459?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 保护全球陆生脊椎动物免受未来海平面上升的影响</title><link>https://www.science.org/doi/abs/10.1126/science.aed5772?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aed5772?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -405,7 +181,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究将海平面上升这一全球变化驱动因子与陆生脊椎动物的分布和存续风险联系起来，属于全球变化与保护科学的核心议题。其价值在于为保护优先区规划和物种风险评估提供了大尺度、前瞻性的空间分析框架，有助于识别未来海平面上升情景下的脆弱物种与关键区域，指导跨区域的保护实践与监测布局。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aed5772?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 尼泊尔的灾难是紧迫的警钟</title><link>https://www.nature.com/articles/d41586-026-03314-6</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aed5772?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 尼泊尔的灾难是紧迫的警钟</title><link>https://www.nature.com/articles/d41586-026-03314-6</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03314-6"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -419,7 +195,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该文立足全球变化与保护科学，强调气候变化下山地灾害风险的加剧，呼吁科学家开展风险评估与响应，对理解气候变暖与人为干扰下的生态系统弹性、山区保护实践与监测预警具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03314-6</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 海量新化石记录挑战地球“五大”大灭绝的既有叙事</title><link>https://www.nature.com/articles/d41586-026-03316-4</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03314-6</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 海量新化石记录挑战地球“五大”大灭绝的既有叙事</title><link>https://www.nature.com/articles/d41586-026-03316-4</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03316-4"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -433,7 +209,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究利用近四百万件化石与人工智能模型重建大尺度灭绝速率与时间格局，直接关涉宏观演化与生物地理中的灭绝动力学问题，挑战了“五大”大灭绝突变式发生的经典叙事。其方法学价值在于展示大数据与机器学习如何提升深时生物多样性曲线的分辨率，为评估灭绝的选择性、速率与生态效应提供新框架，对理解当前全球变化背景下的生物多样性危机具有明确的比较与启示意义。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03316-4</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 蝴蝶翅膀图案使运动难以被识别</title><link>https://www.nature.com/articles/d41586-026-03062-7</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03316-4</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 蝴蝶翅膀图案使运动难以被识别</title><link>https://www.nature.com/articles/d41586-026-03062-7</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03062-7"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -447,7 +223,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究从动物行为学与行为生态学角度探讨蝴蝶翅膀色彩图案如何影响运动猎物的可探测性与捕食者视觉识别，涉及表型适应与伪装策略的生态功能，对理解捕食者-猎物相互作用及运动生态学具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03062-7</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 保护规划应遵循动物生物钟</title><link>https://www.nature.com/articles/d41586-026-03354-y</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03062-7</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 保护规划应遵循动物生物钟</title><link>https://www.nature.com/articles/d41586-026-03354-y</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03354-y"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -461,7 +237,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该文呼吁将动物的时间节律（如昼夜活动、季节性迁徙与繁殖时序）纳入保护规划，提示保护优先区与监测方案需考虑时间维度而非仅空间维度。对保护科学中的人为干扰（如光污染、气候变暖导致的物候错配）评估具有直接方法学价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03354-y</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 干旱与疾病触发顶级捕食者之间的新型相互作用</title><link>https://www.nature.com/articles/s41586-026-11194-z</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03354-y</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 干旱与疾病触发顶级捕食者之间的新型相互作用</title><link>https://www.nature.com/articles/s41586-026-11194-z</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11194-z"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -475,7 +251,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示了气候驱动的资源短缺如何重塑顶级捕食者的觅食行为与种间互作，为理解食物网中自上而下的级联效应提供了新证据。其发现强调极端气候事件可通过改变捕食者行为间接影响群落结构与生态系统功能，对全球变化下的群落生态学与保护管理具有重要启示。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11194-z</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 人类活动驱动的亚马逊碳排放因干旱而放大</title><link>https://www.nature.com/articles/s41586-026-11168-1</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11194-z</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 人类活动驱动的亚马逊碳排放因干旱而放大</title><link>https://www.nature.com/articles/s41586-026-11168-1</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11168-1"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -489,7 +265,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究基于15年大气CO2观测，在生态系统至区域尺度上揭示了亚马逊碳汇减弱及火灾、毁林与干旱胁迫的协同放大效应，直接关联全球变化与保护科学中的生态系统弹性/转折点问题。其长期监测与人为干扰—气候极端事件交互框架，为评估热带森林碳源汇转变及保护优先区规划提供了宏观生态学证据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11168-1</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 极端风暴期间盐沼对波浪衰减的贡献</title><link>https://www.nature.com/articles/s41586-026-11145-8</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11168-1</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 极端风暴期间盐沼对波浪衰减的贡献</title><link>https://www.nature.com/articles/s41586-026-11145-8</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11145-8"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -503,7 +279,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究从生态系统尺度量化了盐沼植被在极端风暴条件下的海岸防护功能及其阈值，直接服务于全球变化下海岸生态系统弹性与基于自然的保护实践（如盐沼修复与海岸带管理规划），并揭示了植被受损—功能衰减之间的非线性响应，对保护优先区划定与灾害风险管理具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11145-8</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 洞穴石笋记录过去45万年来全球季风降雨格局</title><link>https://www.nature.com/articles/d41586-026-03285-8</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11145-8</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 洞穴石笋记录过去45万年来全球季风降雨格局</title><link>https://www.nature.com/articles/d41586-026-03285-8</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03285-8"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -517,7 +293,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究以长尺度古气候代用记录揭示全球季风系统的半球间跷跷板式振荡及其在增暖期的崩溃，为理解大尺度气候-生态系统耦合、历史气候遗留效应对物种分布与群落构建的影响提供了关键宏观气候背景，对预测全球变化下生态系统弹性与转折点具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03285-8</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 植物能否抵御海岸风暴？</title><link>https://www.nature.com/articles/d41586-026-03063-6</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03285-8</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 植物能否抵御海岸风暴？</title><link>https://www.nature.com/articles/d41586-026-03063-6</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03063-6"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -531,7 +307,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究将盐沼植被的消浪护岸功能与风暴扰动下的生态系统退化联系起来，直接服务于全球变化与保护科学中的生态系统弹性/转折点议题，并为基于自然的海岸防护（生态工程与保护优先区规划）提供宏观尺度证据。其“渐进性损伤”视角提示需在群落与景观尺度评估植被防护的阈值与恢复力。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03063-6</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 全球排放放缓——但世界正冲向2°C升温</title><link>https://www.nature.com/articles/d41586-026-03355-x</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03063-6</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 全球排放放缓——但世界正冲向2°C升温</title><link>https://www.nature.com/articles/d41586-026-03355-x</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03355-x"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -545,7 +321,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该报道聚焦全球气候治理与升温轨迹，直接关联全球变化生态学与保护科学的核心议题——气候变暖对生态系统弹性、物种分布与保护优先区规划的胁迫。其价值在于为宏观生态学者提供最新的排放与升温情景边界，提示需在2°C乃至更高升温路径下评估生态转折点与保护对策的紧迫性。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03355-x</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 科学家将一片盐沼放入巨型造波机：他们发现了什么</title><link>https://www.nature.com/articles/d41586-026-03376-6</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03355-x</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 科学家将一片盐沼放入巨型造波机：他们发现了什么</title><link>https://www.nature.com/articles/d41586-026-03376-6</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03376-6"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -559,7 +335,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究在生态系统尺度上揭示了盐沼植被对极端风暴潮的消浪与岸线防护功能，直接服务于全球变化下的海岸带生态修复与基于自然的防灾保护规划。其物理模拟实验思路为量化生态系统弹性与转折点、评估生境结构对灾害缓冲的贡献提供了可借鉴的方法框架。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03376-6</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 一首“摇篮曲”能否拯救珊瑚礁免于灭绝？</title><link>https://www.nature.com/articles/d41586-026-03414-3</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03376-6</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 一首“摇篮曲”能否拯救珊瑚礁免于灭绝？</title><link>https://www.nature.com/articles/d41586-026-03414-3</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03414-3"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -573,7 +349,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该报道聚焦珊瑚礁保护实践中的前沿干预手段，包括利用水下声学播放吸引幼体定居与培育耐热“超级珊瑚”，直接关联保护科学与全球变化下生态系统弹性/转折点议题；其声学监测与行为操控思路为生物声学在栖息地修复中的应用提供了明确启发。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03414-3</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 电力到来后农村社区睡眠减少</title><link>https://www.nature.com/articles/d41586-026-03318-2</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03414-3</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 电力到来后农村社区睡眠减少</title><link>https://www.nature.com/articles/d41586-026-03318-2</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03318-2"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -587,7 +363,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究从行为生态学视角揭示了人为环境改造（电力与智能手机接入）如何快速重塑人类这一物种的睡眠行为节律，属于人类行为生态学与全球变化/人为干扰交叉议题。其价值在于为理解技术化、城市化等全球变化驱动因子对动物（含人类）行为时间分配与昼夜节律的影响提供了准自然实验范式，可启发宏观生态学中关于人为干扰下行为表型可塑性与适应性响应的研究。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03318-2</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 风力涡轮机每年杀死数量惊人的蝙蝠</title><link>https://www.science.org/doi/abs/10.1126/science.aen6352?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03318-2</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 风力涡轮机每年杀死数量惊人的蝙蝠</title><link>https://www.science.org/doi/abs/10.1126/science.aen6352?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aen6352?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -601,7 +377,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该报道聚焦风能开发对蝙蝠种群的致死影响，属于全球变化与保护科学中人为干扰与种群存续的核心议题，可为评估可再生能源的生态代价、制定风电场的选址与运行调控（如风速阈值停机）保护策略提供宏观尺度依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen6352?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[3分][AAAS: Science: Table of Contents] 永远消失</title><link>https://www.science.org/doi/abs/10.1126/science.aen6334?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen6352?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[3分][AAAS: Science: Table of Contents] 永远消失</title><link>https://www.science.org/doi/abs/10.1126/science.aen6334?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aen6334?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -615,7 +391,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 3 / 5&lt;/p&gt;
             &lt;p&gt;该文标题与栏目信息提示其可能涉及物种灭绝与生物多样性丧失的宏观议题，对保护科学中灭绝速率评估、灭绝债务及保护优先区规划具有潜在参考价值；但摘要仅为卷期页码信息，缺乏实质内容，无法确认其具体研究尺度与方法，故相关性与评分持保守判断。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen6334?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 对研究文章《草皮藻重新定义温带礁石的化学景观，限制海带森林恢复》的勘误</title><link>https://www.science.org/doi/abs/10.1126/science.aen4323?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen6334?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 对研究文章《草皮藻重新定义温带礁石的化学景观，限制海带森林恢复》的勘误</title><link>https://www.science.org/doi/abs/10.1126/science.aen4323?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aen4323?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -629,7 +405,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该勘误所涉原始研究聚焦草皮藻通过改变化学景观抑制海带森林恢复，属于群落构建、生态系统弹性与转折点以及保护恢复实践的宏观生态学核心议题，对理解温带礁石生态系统的退化与恢复机制具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen4323?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 鸟类与人类的声音如何比较？</title><link>https://www.science.org/doi/abs/10.1126/science.aem2333?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen4323?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 鸟类与人类的声音如何比较？</title><link>https://www.science.org/doi/abs/10.1126/science.aem2333?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem2333?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -643,7 +419,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究从生物声学与比较行为学角度探讨鸟类鸣声与人类语音的可比性，涉及发声通讯的演化与表型适应问题，属于动物行为学与行为生态学范畴。其价值在于为跨物种声学通讯比较提供概念框架，并可为基于声学监测的鸟类群落与种群研究提供理论基础。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem2333?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 淡水生物多样性所受威胁的全球地理格局</title><link>https://www.science.org/doi/abs/10.1126/science.aeb7910?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem2333?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 淡水生物多样性所受威胁的全球地理格局</title><link>https://www.science.org/doi/abs/10.1126/science.aeb7910?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aeb7910?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -657,7 +433,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究在宏观尺度上刻画了淡水生物多样性所受威胁的全球空间格局，直接服务于全球变化与保护科学领域，可为保护优先区规划、跨区域威胁因子识别与淡水生态系统监测提供关键地理依据，对理解人为干扰下淡水群落与生态系统的脆弱性具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeb7910?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 生物多样性热点地区鸟类区系的基因组侵蚀敲响保护警钟</title><link>https://www.science.org/doi/abs/10.1126/science.aef3063?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeb7910?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 生物多样性热点地区鸟类区系的基因组侵蚀敲响保护警钟</title><link>https://www.science.org/doi/abs/10.1126/science.aef3063?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aef3063?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -671,7 +447,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究从宏观保护基因组学视角揭示生物多样性热点区域鸟类种群的遗传多样性丧失（基因组侵蚀）格局，直接服务于保护优先区规划与种群监测实践。其价值在于将基因组侵蚀作为种群健康与灭绝风险的宏观预警指标，为全球变化背景下鸟类群落保护提供可操作的评估框架。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aef3063?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 快速纵向飞行导致时间偏移与太阳罗盘误差</title><link>https://www.science.org/doi/abs/10.1126/science.adz2542?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aef3063?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 快速纵向飞行导致时间偏移与太阳罗盘误差</title><link>https://www.science.org/doi/abs/10.1126/science.adz2542?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.adz2542?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -685,7 +461,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究聚焦动物长距离快速移动中的导航机制与时间补偿，直接关联动物行为学中的移动生态学与定向导航问题；其揭示的太阳罗盘误差对理解迁徙物种跨纬度/时区飞行时的表型适应与行为可塑性具有明确价值，并可为气候变化下迁徙物候与路径调整的保护研究提供行为学依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.adz2542?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 鸟类鸣唱中普遍存在的模式与人类语言和歌曲相似，且不依赖于发声学习</title><link>https://www.science.org/doi/abs/10.1126/science.adr9983?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.adz2542?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 鸟类鸣唱中普遍存在的模式与人类语言和歌曲相似，且不依赖于发声学习</title><link>https://www.science.org/doi/abs/10.1126/science.adr9983?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.adr9983?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -699,7 +475,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究在生物声学与行为生态学尺度上揭示了鸟类鸣唱与人类语言/歌曲共享的普遍结构规律，并证明这些规律独立于发声学习这一复杂认知能力，为理解动物通讯信号的宏观演化趋同与表型适应提供了新视角。其跨类群比较框架可启发群落声景监测与声学多样性指标的构建，并推动对鸣声结构演化约束与生态功能的进一步检验。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.adr9983?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 仓鸮的祖先完成了一次跨大西洋飞行</title><link>https://www.nature.com/articles/d41586-026-03385-5</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.adr9983?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 仓鸮的祖先完成了一次跨大西洋飞行</title><link>https://www.nature.com/articles/d41586-026-03385-5</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03385-5"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -713,7 +489,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究以基因组证据重建鸮类跨大西洋的扩散路线与拓殖历史，属于生物地理学与宏观演化范畴，为理解大尺度物种分布格局形成、历史扩散事件及区系联系提供了直接案例，对岛屿与大陆间动物区系交流及扩散机制研究具有明确参考价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03385-5</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[3分][Nature] 系于岩石：岩石与水源可得性如何塑造早期沙漠occupation</title><link>https://www.nature.com/articles/d41586-026-03263-0</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03385-5</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[3分][Nature] 系于岩石：岩石与水源可得性如何塑造早期沙漠occupation</title><link>https://www.nature.com/articles/d41586-026-03263-0</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03263-0"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -727,7 +503,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 3 / 5&lt;/p&gt;
             &lt;p&gt;该研究从宏观景观尺度揭示，早期人类对极端干旱环境的occupation并非由单一水源驱动，而是受岩石原料可得性与水文条件共同塑造，为理解人类栖息地选择、景观连通性与干旱区保护/考古生态学提供了明确的空间格局视角。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03263-0</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[3分][Nature] 这片阿拉伯沙漠曾是葱郁天堂，为何古人类却避而远之？</title><link>https://www.nature.com/articles/d41586-026-03484-3</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03263-0</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[3分][Nature] 这片阿拉伯沙漠曾是葱郁天堂，为何古人类却避而远之？</title><link>https://www.nature.com/articles/d41586-026-03484-3</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03484-3"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -741,7 +517,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 3 / 5&lt;/p&gt;
             &lt;p&gt;该报道涉及古人类对干旱区环境的栖息地选择与定居决策，属于行为生态学与生物地理/历史遗留效应交叉的宏观问题，提示水资源之外的环境因子（如资源可预测性、生态承载力）对种群分布格局的约束，对理解大尺度人类—环境耦合与保护规划具有参考价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03484-3</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[3分][AAAS: Science: Table of Contents] 当土壤不受扰动时</title><link>https://www.science.org/doi/abs/10.1126/science.ael2422?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03484-3</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[3分][AAAS: Science: Table of Contents] 当土壤不受扰动时</title><link>https://www.science.org/doi/abs/10.1126/science.ael2422?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.ael2422?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -755,7 +531,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 3 / 5&lt;/p&gt;
             &lt;p&gt;该文聚焦土壤不受扰动状态下的生态效应，属于生态系统与保护科学范畴，可为理解人为干扰（如耕作、压实）对土壤群落与生态系统功能的影响提供宏观视角，并启发土壤保护与生态恢复实践。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael2422?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 中国包容生物多样性的城市规划</title><link>https://www.science.org/doi/abs/10.1126/science.aem0567?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael2422?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 中国包容生物多样性的城市规划</title><link>https://www.science.org/doi/abs/10.1126/science.aem0567?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem0567?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -769,7 +545,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究将生物多样性纳入城市规划决策，直接服务于全球变化与保护科学中的保护优先区规划与城市生态学问题，为在人类主导景观中协调城市发展与物种栖息地保护提供了政策与实践框架，对宏观保护规划具有明确参考价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem0567?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 从源头启动冰冻圈洪水预警</title><link>https://www.science.org/doi/abs/10.1126/science.ael8929?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem0567?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 从源头启动冰冻圈洪水预警</title><link>https://www.science.org/doi/abs/10.1126/science.ael8929?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.ael8929?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -783,7 +559,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该文聚焦冰冻圈洪水预警的源头监测与早期预警体系建设，属于全球变化与保护科学中的灾害风险监测与适应实践范畴，对气候变化背景下高山/极地地区生态系统弹性与人类社区保护规划具有明确的政策与实践价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael8929?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 中国农田需要清洁的排水</title><link>https://www.science.org/doi/abs/10.1126/science.aem2340?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.ael8929?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 中国农田需要清洁的排水</title><link>https://www.science.org/doi/abs/10.1126/science.aem2340?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem2340?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -797,7 +573,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该文关注农业面源污染与农田排水水质管理，属于全球变化与保护科学中的生态系统健康与人为干扰议题，可为农业景观中的水体保护、生态沟渠与湿地缓冲带规划提供政策与科学依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem2340?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 人类世的回响：噪声污染作为全球性威胁</title><link>https://www.science.org/doi/abs/10.1126/science.adu9593?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem2340?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 人类世的回响：噪声污染作为全球性威胁</title><link>https://www.science.org/doi/abs/10.1126/science.adu9593?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.adu9593?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -811,7 +587,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究将人为噪声提升为全球性环境压力因子，直接关联全球变化与保护科学领域，对理解人为干扰如何跨尺度影响动物声学通讯、栖息地选择与群落结构具有明确价值，并为声学监测与保护优先区规划提供宏观视角。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.adu9593?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 病毒—细菌协同感染加速藻华消亡</title><link>https://www.nature.com/articles/s41586-026-11243-7</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.adu9593?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 病毒—细菌协同感染加速藻华消亡</title><link>https://www.nature.com/articles/s41586-026-11243-7</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11243-7"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -825,7 +601,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示了病毒—细菌协同这一此前未被认识的死亡因子在藻华消亡中的作用，直接关联浮游植物群落动态与海洋碳循环，为理解群落构建中的物种互作（跨界协同）及生态系统弹性/转折点提供了新机制；同时提示微生物互作可作为监测与预测藻华消亡及碳输出的重要切入点，对全球变化下的海洋生态保护与碳汇管理具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11243-7</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 攻击经验与观察驱动共享的行为和神经变化</title><link>https://www.nature.com/articles/s41586-026-11217-9</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11243-7</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 攻击经验与观察驱动共享的行为和神经变化</title><link>https://www.nature.com/articles/s41586-026-11217-9</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11217-9"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -839,7 +615,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究从个体行为可塑性与经验依赖的表型适应角度，揭示了社会经验（亲身经历与观察学习）如何塑造攻击行为控制策略，属于动物行为学与行为生态学的核心议题。其“经验—神经激活模式—行为策略”的框架可启发对动物社会学习、行为综合征及群体内行为传递的宏观行为生态学研究，并为理解人为干扰下动物攻击性与社会行为的适应性调整提供机制线索。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11217-9</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 生态与社会线索协同编排果蝇的求偶行为</title><link>https://www.nature.com/articles/s41586-026-11209-9</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11217-9</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 生态与社会线索协同编排果蝇的求偶行为</title><link>https://www.nature.com/articles/s41586-026-11209-9</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11209-9"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -853,7 +629,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示了多模态环境线索（食物气味等生态线索与同种个体运动等社会线索）如何整合驱动群体求偶同步，为动物行为生态学中群体决策、求偶信号整合与繁殖时机选择提供了机制性范例；其“生态-社会线索协同”框架可推广至其他类群的集群繁殖与栖息地选择研究，并提示环境变化如何通过改变线索可用性影响繁殖同步与种群动态。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11209-9</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 当人类消失时，生物多样性出现出人意料的转折</title><link>https://www.nature.com/articles/d41586-026-03505-1</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11209-9</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 当人类消失时，生物多样性出现出人意料的转折</title><link>https://www.nature.com/articles/d41586-026-03505-1</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03505-1"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -867,7 +643,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究将人口减少这一人口—社会过程纳入保护科学的核心议题，提示宏观生态学需重新审视人类活动强度与生物多样性之间的非线性关系。它为研究人为干扰梯度下的群落重组、生态系统弹性与保护优先区规划提供了新的问题框架，尤其适用于探讨弃耕、乡村收缩与再野化背景下的生物多样性响应。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03505-1</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 神秘的炭疽疫情在非洲杀死河马——引发对人类传播的担忧</title><link>https://www.nature.com/articles/d41586-026-03580-4</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03505-1</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 神秘的炭疽疫情在非洲杀死河马——引发对人类传播的担忧</title><link>https://www.nature.com/articles/d41586-026-03580-4</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03580-4"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -881,7 +657,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该报道聚焦野生动物种群大规模死亡事件及其人畜共患病溢出风险，属于保护科学与疾病生态学交叉议题，对理解病原体在野生动物种群与人类之间的传播动态、以及疫情暴发下的保护管理决策具有直接价值，并提示宏观生态监测在早期预警中的作用。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03580-4</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 果实、果蝇与性致勃发：食物气味如何触发性唤起</title><link>https://www.nature.com/articles/d41586-026-03271-0</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03580-4</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 果实、果蝇与性致勃发：食物气味如何触发性唤起</title><link>https://www.nature.com/articles/d41586-026-03271-0</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03271-0"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -895,7 +671,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示了环境嗅觉线索（食物气味）如何调控动物的求偶行为启动，属于动物行为学与行为生态学中环境线索—行为决策耦合的核心议题，对理解栖息地资源可利用性如何塑造繁殖行为与种群动态具有明确价值，也为宏观尺度上资源分布变化影响动物繁殖适合度的推断提供了机制性行为学依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03271-0</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 生态系统依赖于人：不要抛弃他们</title><link>https://www.nature.com/articles/d41586-026-03544-8</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03271-0</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 生态系统依赖于人：不要抛弃他们</title><link>https://www.nature.com/articles/d41586-026-03544-8</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03544-8"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -909,7 +685,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该文挑战了“人类活动必然损害自然”的保护生物学传统假设，提示在保护规划与生态系统管理中应重新审视人类作为生物多样性塑造者的角色，对保护实践、人地耦合系统与生态系统弹性研究具有明确的观念启发价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03544-8</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 蜘蛛的睡眠阶段</title><link>https://www.nature.com/articles/d41586-026-03487-0</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03544-8</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 蜘蛛的睡眠阶段</title><link>https://www.nature.com/articles/d41586-026-03487-0</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03487-0"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -923,7 +699,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究以蜘蛛为对象探讨无脊椎动物睡眠行为与脊椎动物的可比性，直接切入动物行为学中睡眠演化的宏观比较问题，为跨类群行为同源性与睡眠功能演化提供了新视角，并提示无脊椎类群可作为研究行为演化保守性的重要模型体系。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03487-0</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[3分][Nature] 简报对话：认识那些用侧翻翻滚逃离危险的蛇类</title><link>https://www.nature.com/articles/d41586-026-03632-9</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03487-0</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[3分][Nature] 简报对话：认识那些用侧翻翻滚逃离危险的蛇类</title><link>https://www.nature.com/articles/d41586-026-03632-9</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03632-9"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -937,7 +713,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 3 / 5&lt;/p&gt;
             &lt;p&gt;该报道聚焦蛇类的侧翻翻滚（cartwheel）防御行为，属于动物行为学与行为生态学中的反捕食策略与表型适应范畴，可为理解捕食—被捕食互动中的行为多样性及比较行为学研究提供线索；但作为新闻简报，缺乏系统的宏观生态学或保护实践数据支撑，科学深度有限。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03632-9</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 甲虫的热红外授粉</title><link>https://www.science.org/doi/abs/10.1126/science.aen0889?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03632-9</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 甲虫的热红外授粉</title><link>https://www.science.org/doi/abs/10.1126/science.aen0889?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aen0889?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -951,7 +727,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示甲虫利用热红外信号完成授粉，属于动物行为学与感觉生态学交叉的表型适应研究，拓展了传粉者-植物互作中非视觉通讯机制的认识。对理解群落中物种互作网络构建、传粉功能性状演化及气候变化下传粉服务保护具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen0889?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 跨界鱼类的协同保护</title><link>https://www.science.org/doi/abs/10.1126/science.aem4589?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen0889?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 跨界鱼类的协同保护</title><link>https://www.science.org/doi/abs/10.1126/science.aem4589?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem4589?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -965,7 +741,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该文聚焦跨界鱼类保护实践，强调跨国协同治理与保护优先区规划，直接呼应保护科学中跨境种群管理与政策协调的核心议题，对宏观保护规划与渔业资源可持续管理具有明确政策与实践价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem4589?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 美国湿地保护地图低估湿地范围</title><link>https://www.science.org/doi/abs/10.1126/science.aem4493?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem4589?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 美国湿地保护地图低估湿地范围</title><link>https://www.science.org/doi/abs/10.1126/science.aem4493?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem4493?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -979,7 +755,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究指出美国现有湿地保护地图存在系统性低估，直接关系到保护优先区规划与湿地生态系统监测的准确性，对全球变化下的保护科学具有警示价值，并提示宏观生态学中空间数据偏差可能影响保护决策。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem4493?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 人类对大象社会生活的毁灭性影响</title><link>https://www.science.org/doi/abs/10.1126/science.aem6415?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem4493?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 人类对大象社会生活的毁灭性影响</title><link>https://www.science.org/doi/abs/10.1126/science.aem6415?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem6415?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -993,7 +769,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究聚焦人类活动（如偷猎、栖息地破碎化与干扰）如何重塑大象的社会结构、群体决策与行为生态，直接关联动物行为学与保护科学的核心议题。其价值在于揭示人为干扰对长寿命、高社会性物种社会网络的宏观后果，为种群存续与保护干预提供行为生态学依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem6415?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 氧气揭示地球碳汇的奥秘</title><link>https://www.science.org/doi/abs/10.1126/science.aem7174?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem6415?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 氧气揭示地球碳汇的奥秘</title><link>https://www.science.org/doi/abs/10.1126/science.aem7174?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem7174?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1007,7 +783,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究通过大气氧观测来约束全球碳汇的收支与分布，直接服务于全球变化生态学中碳循环—气候反馈这一核心问题；其思路可启发将大气氧信号与生态系统碳通量、碳汇稳定性及转折点监测相结合，为宏观尺度碳汇评估与气候政策提供独立约束。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem7174?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 气候干旱加剧全球河流硝酸盐负荷，超出人类输入的影响</title><link>https://www.science.org/doi/abs/10.1126/science.aeg2366?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem7174?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 气候干旱加剧全球河流硝酸盐负荷，超出人类输入的影响</title><link>https://www.science.org/doi/abs/10.1126/science.aeg2366?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aeg2366?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1021,7 +797,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究在流域与全球尺度上揭示了气候干旱对河流硝酸盐输出的放大效应，将气候变化与生物地球化学循环、水质退化联系起来，对全球变化生态学与流域保护管理具有直接价值。其宏观空间格局分析与人类活动驱动因子的对比框架，可为生态系统弹性与保护优先区规划研究提供借鉴。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeg2366?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 距今12.5万年前阿拉伯古湖岸的毒化狩猎武器、巨型动物与植物利用</title><link>https://www.science.org/doi/abs/10.1126/science.aef9342?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeg2366?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 距今12.5万年前阿拉伯古湖岸的毒化狩猎武器、巨型动物与植物利用</title><link>https://www.science.org/doi/abs/10.1126/science.aef9342?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aef9342?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1035,7 +811,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究通过考古遗存揭示古人类对巨型动物的狩猎策略与植物资源利用，为理解大型动物群落动态、人类-环境相互作用及史前生态系统中的捕食者-猎物关系提供了关键证据，对宏观生态学中的食物网结构与人类生态位演化具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aef9342?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 亚洲象种群统计周转率上升与隔离加剧先于社会结构碎片化</title><link>https://www.science.org/doi/abs/10.1126/science.aef6714?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aef9342?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 亚洲象种群统计周转率上升与隔离加剧先于社会结构碎片化</title><link>https://www.science.org/doi/abs/10.1126/science.aef6714?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aef6714?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1049,7 +825,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究从种群统计与保护生物学视角揭示亚洲象社会结构碎片化的前兆过程，直接关联种群动态、社会行为与保护实践，为理解大型长寿命动物的社会解体机制及制定保护优先策略提供了宏观尺度证据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aef6714?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 大气氧揭示自1990年以来海洋碳汇增强与陆地净碳汇停滞</title><link>https://www.science.org/doi/abs/10.1126/science.aed9544?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aef6714?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 大气氧揭示自1990年以来海洋碳汇增强与陆地净碳汇停滞</title><link>https://www.science.org/doi/abs/10.1126/science.aed9544?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aed9544?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1063,7 +839,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究利用大气O2浓度变化这一全球尺度地球化学示踪指标，分离并量化了海洋与陆地碳汇的长期趋势，直接回应全球变化生态学中碳循环源汇格局演变这一核心问题。其方法为宏观生态学与生物地球化学交叉研究提供了独立于CO2观测的约束手段，对评估陆地生态系统碳汇饱和风险与气候政策制定具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aed9544?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 严重干旱与气候变暖加剧仙人掌物种的灭绝风险</title><link>https://www.nature.com/articles/s41586-026-11265-1</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aed9544?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 严重干旱与气候变暖加剧仙人掌物种的灭绝风险</title><link>https://www.nature.com/articles/s41586-026-11265-1</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11265-1"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1077,7 +853,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究立足全球变化与保护科学尺度，量化了干旱与增温对仙人掌类群适宜气候区的压缩效应，直接服务于濒危类群灭绝风险评估与保护优先区规划。其宏观气候生态位建模思路可推广至其他干旱区特有类群的脆弱性评估，并为气候情景下的保护决策提供定量依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11265-1</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 人类土地利用驱动陆生野生动物体内微塑料丰度</title><link>https://www.nature.com/articles/s41586-026-11285-x</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11265-1</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 人类土地利用驱动陆生野生动物体内微塑料丰度</title><link>https://www.nature.com/articles/s41586-026-11285-x</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11285-x"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1091,7 +867,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究将微塑料污染这一全球变化胁迫因子与景观尺度的人类土地利用格局、动物个体空间利用行为相耦合，揭示了人为干扰梯度下野生动物暴露风险的空间异质性，为保护科学中人类活动影响评估与监测优先区规划提供了宏观尺度证据；同时提示偏远生境亦非免于污染，拓展了全球变化生态学中污染物扩散与野生动物健康的研究框架。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11285-x</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 生物技术创新是限制气候变化的机遇</title><link>https://www.nature.com/articles/d41586-026-03621-y</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11285-x</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 生物技术创新是限制气候变化的机遇</title><link>https://www.nature.com/articles/d41586-026-03621-y</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03621-y"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1105,7 +881,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该文将农业生物技术置于全球变化与保护科学的框架下，探讨粮食系统对气候变暖与生物多样性丧失的缓解路径，为宏观生态学中人类主导生态系统的可持续管理与保护实践提供了政策与跨学科视角。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03621-y</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 气候变暖背景下干旱严重威胁仙人掌类植物</title><link>https://www.nature.com/articles/d41586-026-03496-z</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03621-y</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 气候变暖背景下干旱严重威胁仙人掌类植物</title><link>https://www.nature.com/articles/d41586-026-03496-z</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03496-z"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1119,7 +895,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究将极端干旱事件而非仅气候均值纳入物种分布预测，揭示了极端气候对干旱区特有植物类群的严重威胁，为全球变化生物学中“极端事件—生物多样性”耦合机制提供了关键证据。其评估框架可直接支撑保护优先区规划与濒危物种红色名录的气候风险评估，并提示宏观生态学预测模型应系统整合极端事件维度。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03496-z</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 微塑料改变了大太平洋垃圾带附近海水的颜色</title><link>https://www.nature.com/articles/d41586-026-03637-4</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03496-z</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 微塑料改变了大太平洋垃圾带附近海水的颜色</title><link>https://www.nature.com/articles/d41586-026-03637-4</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03637-4"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1133,7 +909,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究将海洋塑料污染这一全球变化压力与遥感可观测的生态系统表观属性（水体颜色）联系起来，提示微塑料可能通过改变光学环境进而影响浮游植物群落与初级生产过程。对宏观生态学而言，它为在大尺度上利用卫星水色监测人为干扰的生态效应、识别生态系统转折点提供了新思路，也支持海洋保护优先区规划与污染监测技术发展。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03637-4</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 即便是巴西偏远地区的大食蚁兽，血液中也含有微塑料</title><link>https://www.nature.com/articles/d41586-026-03660-5</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03637-4</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 即便是巴西偏远地区的大食蚁兽，血液中也含有微塑料</title><link>https://www.nature.com/articles/d41586-026-03660-5</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03660-5"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1147,7 +923,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究将野生动物空间移动生态学与人类活动暴露（微塑料污染）联系起来，属于全球变化与保护科学范畴，可为污染暴露风险评估与保护优先区规划提供宏观尺度证据；其“移动轨迹—人为压力叠加”的分析框架对宏观生态学中的人为干扰效应研究具有方法学借鉴价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03660-5</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 把握全球野生动物贸易的规模</title><link>https://www.nature.com/articles/d41586-026-03591-1</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03660-5</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 把握全球野生动物贸易的规模</title><link>https://www.nature.com/articles/d41586-026-03591-1</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03591-1"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1161,7 +937,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究在全球尺度上量化了野生动物贸易的物种规模，为保护科学提供了关键基线数据，直接支撑贸易驱动下的物种受威胁评估与保护优先区规划。其将贸易网络与物种多样性格局关联的视角，有助于揭示全球变化背景下人为干扰对生物多样性的宏观影响，并为监测与执法政策提供科学依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03591-1</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 对仙人掌而言过于干旱：极端干旱可能将标志性物种推向灭绝</title><link>https://www.nature.com/articles/d41586-026-03671-2</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03591-1</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 对仙人掌而言过于干旱：极端干旱可能将标志性物种推向灭绝</title><link>https://www.nature.com/articles/d41586-026-03671-2</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03671-2"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1175,7 +951,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究聚焦极端干旱驱动下标志性植物类群在美洲大尺度上的栖息地丧失与灭绝风险，直接关联全球变化与保护科学中的气候极端事件生态效应、物种分布收缩与保护优先区规划问题。其价值在于将干旱胁迫与宏观分布格局及灭绝风险评估相衔接，为干旱区生物区系对气候变化的脆弱性评估和监测保护实践提供依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03671-2</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 响尾蛇也有个性——且对毒液产生有影响</title><link>https://www.nature.com/articles/d41586-026-03536-8</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03671-2</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 响尾蛇也有个性——且对毒液产生有影响</title><link>https://www.nature.com/articles/d41586-026-03536-8</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03536-8"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1189,7 +965,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究将动物个性（行为综合征）与防御性毒液投入联系起来，属于动物行为学与行为生态学中的表型适应问题，提示个体行为差异可影响生态互作与防御成本。对宏观生态学的启发在于：个体行为变异可能是种群与群落层面互作格局的重要底层机制，并可为保护实践中基于行为表型的监测与管理提供依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03536-8</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 破纪录的埃博拉疫情：手机数据重建病毒传播的最初数周</title><link>https://www.nature.com/articles/d41586-026-03666-z</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03536-8</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 破纪录的埃博拉疫情：手机数据重建病毒传播的最初数周</title><link>https://www.nature.com/articles/d41586-026-03666-z</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03666-z"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1203,7 +979,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究展示了利用手机移动数据这一宏观尺度的监测技术重建疫情早期空间传播动态，对保护科学与全球变化下的疾病生态学具有明确价值：它揭示了监测系统失效如何延误人畜共患病暴发的发现，并为基于移动性数据的早期预警与保护性干预规划提供了方法学范例。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03666-z</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 谁需要性？附近没有配偶时海带进行无性繁殖</title><link>https://www.nature.com/articles/d41586-026-03665-0</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03666-z</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 谁需要性？附近没有配偶时海带进行无性繁殖</title><link>https://www.nature.com/articles/d41586-026-03665-0</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03665-0"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1217,7 +993,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示褐藻在缺乏配偶时的繁殖方式转换，属于表型可塑性与生活史适应范畴，对理解种群在环境变化下的维持机制具有价值；同时直接关联气候变暖下的保护实践，可为海藻林生态系统保护与恢复策略提供依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03665-0</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 印度尼西亚纸浆行业森林砍伐风险上升</title><link>https://www.science.org/doi/abs/10.1126/science.aeb9995?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03665-0</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 印度尼西亚纸浆行业森林砍伐风险上升</title><link>https://www.science.org/doi/abs/10.1126/science.aeb9995?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aeb9995?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1231,7 +1007,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究聚焦于人为干扰（纸浆产业扩张）驱动的热带森林砍伐风险，直接关联全球变化与保护科学中的土地利用变化、生态系统退化与保护优先区规划问题。其价值在于揭示商品驱动型森林丧失的宏观格局与政策脆弱性，为热带地区生态弹性评估和可持续供应链治理提供科学依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeb9995?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 让生态项目在规模化层面发挥作用</title><link>https://www.science.org/doi/abs/10.1126/science.aen0206?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeb9995?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 让生态项目在规模化层面发挥作用</title><link>https://www.science.org/doi/abs/10.1126/science.aen0206?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aen0206?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1245,7 +1021,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究聚焦于大规模生态项目的实施与推广，直接关联保护实践与全球变化应对中的政策落地问题，对保护科学中监测方案设计、跨尺度生态管理及项目可扩展性评估具有明确参考价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen0206?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 模型显示：捕杀更多海狮无助于濒危鲑鱼恢复</title><link>https://www.science.org/doi/abs/10.1126/science.aeo2675?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aen0206?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 模型显示：捕杀更多海狮无助于濒危鲑鱼恢复</title><link>https://www.science.org/doi/abs/10.1126/science.aeo2675?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aeo2675?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1259,7 +1035,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究以模型评估捕食者控制这一保护干预措施对濒危鲑鱼恢复的实际效果，直接回应保护实践中“捕食者—猎物”管理争议，属于保护科学与生态系统管理的宏观尺度问题。其价值在于提示保护决策需基于种群与食物网动态的定量评估，而非直觉性捕杀，对濒危物种恢复策略与人为干扰管理具有明确指导意义。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeo2675?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 超越封闭式昆虫养殖</title><link>https://www.science.org/doi/abs/10.1126/science.aem5274?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeo2675?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 超越封闭式昆虫养殖</title><link>https://www.science.org/doi/abs/10.1126/science.aem5274?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aem5274?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1273,7 +1049,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该文探讨昆虫养殖从封闭式生产向开放或生态整合模式的转变，涉及农业生态系统中昆虫种群管理、资源循环与可持续生产，对保护科学中的可持续食物系统与人为干扰下的生态系统弹性研究具有明确参考价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem5274?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 熊蜂的认知</title><link>https://www.science.org/doi/abs/10.1126/science.aek1724?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aem5274?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 熊蜂的认知</title><link>https://www.science.org/doi/abs/10.1126/science.aek1724?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aek1724?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1287,7 +1063,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究聚焦熊蜂的认知能力，属于动物行为学与行为生态学范畴，有助于理解传粉昆虫的学习记忆、觅食决策与表型可塑性，对评估环境变化下传粉者适应力及保护实践具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aek1724?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 大气有机氮是全球海洋的主要营养来源</title><link>https://www.science.org/doi/abs/10.1126/science.aeg4265?af=R</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aek1724?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 大气有机氮是全球海洋的主要营养来源</title><link>https://www.science.org/doi/abs/10.1126/science.aeg4265?af=R</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aeg4265?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1301,7 +1077,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示大气有机氮沉降作为全球海洋营养盐输入的重要途径，直接关联海洋生态系统营养供给与初级生产力格局，为理解全球变化下海洋生态系统的养分循环与响应提供了宏观尺度新视角，对生物地球化学循环与生态系统弹性研究具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeg4265?af=R</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 热带土地利用集约化重塑生物多样性</title><link>https://www.nature.com/articles/s41586-026-11298-6</link><description>
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeg4265?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 热带土地利用集约化重塑生物多样性</title><link>https://www.nature.com/articles/s41586-026-11298-6</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11298-6"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1315,7 +1091,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究立足群落与景观尺度，揭示土地利用集约化如何通过改变群落嵌套结构重组生物多样性，为理解人为干扰下的群落构建机制提供了新视角。其多类群、景观尺度的分析框架对农业-自然镶嵌景观中的保护优先区规划与生境管理具有直接指导价值，并强调保护实践需超越单一地点、单一类群的传统思路。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11298-6</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 损伤诱导信号协调蝗虫的免疫与同类相食行为</title><link>https://www.nature.com/articles/s41586-026-11297-7</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11298-6</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 损伤诱导信号协调蝗虫的免疫与同类相食行为</title><link>https://www.nature.com/articles/s41586-026-11297-7</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11297-7"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1329,7 +1105,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示了损伤状态依赖的化学信号如何同时调控个体免疫防御与种群内同类相食行为，为理解动物行为生态学中的表型可塑性与社会互作提供了新视角；其阈值依赖的信号转换机制对宏观生态学中种群密度制约的种内互作及疾病-行为耦合研究具有明确启发价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11297-7</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 岛屿蜜蜂丰富度与特有性的全球格局及驱动因素</title><link>https://www.nature.com/articles/s41586-026-11325-6</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11297-7</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 岛屿蜜蜂丰富度与特有性的全球格局及驱动因素</title><link>https://www.nature.com/articles/s41586-026-11325-6</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11325-6"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1343,7 +1119,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究在岛屿生物地理学框架下量化了全球蜜蜂多样性格局，直接检验面积、隔离与演化多样化对丰富度和特有性的驱动，为理解大尺度物种多样性形成与维持机制提供了关键证据。其特有性格局与驱动因素分析可为岛屿传粉者保护优先区规划和全球变化下的生物多样性监测提供宏观科学依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11325-6</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 布冈夜蛾依靠光依赖性磁倾角罗盘导航</title><link>https://www.nature.com/articles/s41586-026-11322-9</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11325-6</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 布冈夜蛾依靠光依赖性磁倾角罗盘导航</title><link>https://www.nature.com/articles/s41586-026-11322-9</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11322-9"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1357,7 +1133,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示了夜行性迁徙昆虫整合星象与地磁倾角罗盘的多模态导航机制，为理解长距离迁徙的行为生态学与定向适应提供了关键证据。其光依赖性磁感应机制对预测光污染等全球变化因素如何干扰迁徙路线具有明确的保护科学价值，也为宏观尺度上迁徙连通性与种群动态研究提供了行为学基础。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11322-9</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 中国南方晚期直立人的雨林适应</title><link>https://www.nature.com/articles/s41586-026-11155-6</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11322-9</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 中国南方晚期直立人的雨林适应</title><link>https://www.nature.com/articles/s41586-026-11155-6</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11155-6"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1371,7 +1147,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究将古人类化石记录与古生态重建结合，揭示了直立人对封闭雨林栖息地的生态适应，拓展了人类演化中栖息地选择与表型适应的宏观生态学讨论；其年代框架与生态系统类型的关联为理解古气候背景下的物种分布格局与行为可塑性提供了关键证据，对宏观演化与生物地理研究具有明确参考价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11155-6</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 广泛的落叶性揭示亚马逊多样的物候策略</title><link>https://www.nature.com/articles/s41586-026-11284-y</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11155-6</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 广泛的落叶性揭示亚马逊多样的物候策略</title><link>https://www.nature.com/articles/s41586-026-11284-y</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11284-y"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1385,7 +1161,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究在全流域宏观尺度上重新刻画亚马逊雨林的落叶性与物候策略多样性，挑战了以往将亚马逊视为常绿均质系统的传统认知，为理解热带森林对季节性与气候变异的响应机制提供了新框架。其高分辨率遥感方法可支撑全球变化下森林生态系统弹性、转折点识别及保护优先区规划等宏观生态学与保护科学问题。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11284-y</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 受伤的蝗虫是愈合还是被同类相食取决于一种细菌气味分子的水平</title><link>https://www.nature.com/articles/d41586-026-03599-7</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11284-y</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 受伤的蝗虫是愈合还是被同类相食取决于一种细菌气味分子的水平</title><link>https://www.nature.com/articles/d41586-026-03599-7</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03599-7"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1399,7 +1175,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示了细菌源化学信号在蝗虫受伤后介导免疫激活与同类相食行为转换的双重角色，为理解动物行为生态学中化学通讯、群体内互作与疾病防御的表型可塑性提供了新视角；同时，其关于密度依赖型同类相食的机制对蝗灾种群暴发动态与防控实践具有潜在价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03599-7</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 对亚马逊叶片季节性的一种新认识</title><link>https://www.nature.com/articles/d41586-026-03490-5</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03599-7</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 对亚马逊叶片季节性的一种新认识</title><link>https://www.nature.com/articles/d41586-026-03490-5</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03490-5"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1413,7 +1189,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究利用高分辨率遥感重新刻画亚马逊冠层物候格局，挑战了“常绿雨林”的传统认知，为理解热带森林季节性、碳循环与生态系统弹性提供了宏观尺度证据；其监测思路可推广至全球变化下的森林动态与保护监测。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03490-5</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 丛林之王？这位早期人类的生存技能竟与我们不相上下</title><link>https://www.nature.com/articles/d41586-026-03777-7</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03490-5</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 丛林之王？这位早期人类的生存技能竟与我们不相上下</title><link>https://www.nature.com/articles/d41586-026-03777-7</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03777-7"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1427,7 +1203,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究通过化石证据重建早期人类（直立人）的栖息地利用与生态位宽度，直接关联生物地理学中的物种分布格局与表型/行为适应问题，提示宏观生态学中“生态位保守性 vs. 生态位可塑性”在人类演化中的体现；同时为理解古环境变化对大型哺乳动物分布与存续的影响提供保护生物学意义上的历史参照。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03777-7</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[5分][Nature] 热带土地利用集约化以预期与意外的方式重塑生物多样性</title><link>https://www.nature.com/articles/d41586-026-03602-1</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03777-7</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 热带土地利用集约化以预期与意外的方式重塑生物多样性</title><link>https://www.nature.com/articles/d41586-026-03602-1</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03602-1"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1441,7 +1217,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
             &lt;p&gt;该研究在景观尺度上系统评估了农业集约化对从微生物到脊椎动物的多类群生物多样性的影响，直接回应了全球变化与保护科学中土地利用强度如何跨尺度重塑群落结构与物种组成的核心问题。其多类群、多空间尺度的设计为识别集约化驱动下的群落同质化与物种丧失机制提供了重要范式，对热带生物多样性热点区的保护优先区规划与可持续农业管理具有明确指导价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03602-1</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 细菌与病毒联手加速藻华消亡</title><link>https://www.nature.com/articles/d41586-026-03606-x</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03602-1</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 细菌与病毒联手加速藻华消亡</title><link>https://www.nature.com/articles/d41586-026-03606-x</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03606-x"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1455,7 +1231,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示了微生物群落中跨界互作（细菌—病毒—藻类）如何调控藻华这一宏观生态事件的终结过程，为理解群落构建、生态系统弹性与转折点提供了新机制视角；同时，藻华消亡速率直接关联海洋碳固定与食物网能量流动，对全球变化背景下有害藻华监测与生态管理具有明确价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03606-x</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[3分][Nature] 每日简报：直立人具备在雨林中繁衍生息的能力</title><link>https://www.nature.com/articles/d41586-026-03797-3</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03606-x</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[3分][Nature] 每日简报：直立人具备在雨林中繁衍生息的能力</title><link>https://www.nature.com/articles/d41586-026-03797-3</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03797-3"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1469,7 +1245,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 3 / 5&lt;/p&gt;
             &lt;p&gt;该研究通过化石牙齿证据拓展了直立人的栖息地生态位，对理解古人类的行为生态学、栖息地选择与表型适应具有价值，并为宏观演化中生态位扩张与适应辐射的讨论提供实证线索。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03797-3</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 更多热带气旋在最糟糕的时刻达到最强威力</title><link>https://www.nature.com/articles/d41586-026-03748-y</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03797-3</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 更多热带气旋在最糟糕的时刻达到最强威力</title><link>https://www.nature.com/articles/d41586-026-03748-y</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03748-y"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1483,7 +1259,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究将气候变化与热带气旋登陆强度增强联系起来，直接服务于全球变化生态学与灾害风险保护科学，提示沿海生态系统与人类社会面临的气候驱动极端事件风险正在上升，为保护优先区规划与海岸带适应性管理提供了宏观尺度上的科学依据。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03748-y</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 这些气象数据缺口影响着全球的预报：填补缺口并非慈善之举</title><link>https://www.nature.com/articles/d41586-026-03811-8</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03748-y</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 这些气象数据缺口影响着全球的预报：填补缺口并非慈善之举</title><link>https://www.nature.com/articles/d41586-026-03811-8</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03811-8"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1497,7 +1273,7 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该文从全球变化与保护科学视角强调，低收入国家气象观测数据的系统性缺口会削弱全球气候灾害预警能力，直接关系到极端气候事件的风险评估与生态监测网络的空间代表性。对宏观生态学而言，它提示气候驱动格局分析与保护优先区规划必须正视观测数据的地理偏差，否则物种分布模型与生态系统转折点预测的可靠性将受限于数据空白区域。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03811-8</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item><item><title>[4分][Nature] 欺诈行为助力小火蚁生存与征服</title><link>https://www.nature.com/articles/d41586-026-03776-8</link><description>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03811-8</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 欺诈行为助力小火蚁生存与征服</title><link>https://www.nature.com/articles/d41586-026-03776-8</link><description>
             &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
             &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03776-8"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
             &lt;hr/&gt;
@@ -1511,4 +1287,158 @@
             &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
             &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
             &lt;p&gt;该研究揭示了入侵蚂蚁通过行为策略（欺诈与协同攻击）在种间竞争中战胜体型更大的本地物种，为理解生物入侵中的行为生态学机制、群落构建与种间竞争动态提供了新视角，对入侵物种风险评估与保护管理具有明确参考价值。&lt;/p&gt;
-            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03776-8</guid><pubDate>Mon, 23 Nov 2026 06:26:04 +0000</pubDate></item></channel></rss>
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03776-8</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][AAAS: Science: Table of Contents] 两极地区：温暖海水正从底部侵蚀海冰</title><link>https://www.science.org/doi/abs/10.1126/science.aeo3727?af=R</link><description>
+            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aeo3727?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
+            &lt;p&gt;At both poles, warm water is eating away sea ice from below&lt;/p&gt;
+            &lt;h3&gt;【中文标题】&lt;/h3&gt;
+            &lt;p&gt;两极地区：温暖海水正从底部侵蚀海冰&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Science, Volume 394, Issue 6827, Page 924-924, November 2026.&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
+            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
+            &lt;p&gt;该报道聚焦极地海冰在气候变暖下的底部融化机制，直接关联全球变化与极地生态系统响应这一宏观生态学核心议题，为理解海冰退缩对极地食物网、栖息地丧失及保护优先区规划提供了关键背景，并提示需关注气候转折点与生态系统弹性。&lt;/p&gt;
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aeo3727?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[3分][AAAS: Science: Table of Contents] 运动中的欺骗</title><link>https://www.science.org/doi/abs/10.1126/science.aek0041?af=R</link><description>
+            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aek0041?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
+            &lt;p&gt;Deception in motion&lt;/p&gt;
+            &lt;h3&gt;【中文标题】&lt;/h3&gt;
+            &lt;p&gt;运动中的欺骗&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Science, Volume 394, Issue 6827, Page 935-937, November 2026.&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
+            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 3 / 5&lt;/p&gt;
+            &lt;p&gt;该文探讨运动过程中的欺骗行为，可能涉及动物行为生态学中的信号欺骗、觅食或求偶策略，对理解行为适应与种间互作具有参考价值；但摘要信息不足，具体宏观生态学价值需结合全文判断。&lt;/p&gt;
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aek0041?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 整合成熟与新兴工具从地面到空中评估野生动物健康状况</title><link>https://www.science.org/doi/abs/10.1126/science.aed3374?af=R</link><description>
+            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aed3374?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
+            &lt;p&gt;Integrating established and emerging tools to assess wildlife condition from the ground, up&lt;/p&gt;
+            &lt;h3&gt;【中文标题】&lt;/h3&gt;
+            &lt;p&gt;整合成熟与新兴工具从地面到空中评估野生动物健康状况&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Science, Volume 394, Issue 6827, Page 950-959, November 2026.&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
+            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
+            &lt;p&gt;该研究聚焦野生动物健康状态的监测与评估方法整合，属于保护科学中的监测技术领域，对宏观生态学中的种群与生态系统健康评估、保护实践具有直接方法学价值，可为大尺度野生动物保护监测体系构建提供工具框架。&lt;/p&gt;
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aed3374?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][AAAS: Science: Table of Contents] 2023–2024年创纪录变暖期间地表水的骤然下降</title><link>https://www.science.org/doi/abs/10.1126/science.aei2575?af=R</link><description>
+            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; AAAS: Science: Table of Contents&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.science.org/doi/abs/10.1126/science.aei2575?af=R"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
+            &lt;p&gt;Abrupt surface water decline during 2023–2024 record warming&lt;/p&gt;
+            &lt;h3&gt;【中文标题】&lt;/h3&gt;
+            &lt;p&gt;2023–2024年创纪录变暖期间地表水的骤然下降&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Science, Volume 394, Issue 6827, Page 1027-1032, November 2026.&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
+            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
+            &lt;p&gt;该研究聚焦于创纪录变暖背景下地表水资源的急剧下降，直接关联全球变化与生态系统弹性/转折点这一宏观生态学核心议题。其价值在于揭示气候变暖对区域水文与生态系统稳定性的胁迫机制，为评估生态系统对极端气候事件的响应与保护优先区规划提供大尺度证据。&lt;/p&gt;
+            </description><guid isPermaLink="false">https://www.science.org/doi/abs/10.1126/science.aei2575?af=R</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 喜马拉雅灾害要求跨境生物多样性保护</title><link>https://www.nature.com/articles/d41586-026-03825-2</link><description>
+            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03825-2"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
+            &lt;p&gt;Himalayan disasters demand biodiversity conservation across borders&lt;/p&gt;
+            &lt;h3&gt;【中文标题】&lt;/h3&gt;
+            &lt;p&gt;喜马拉雅灾害要求跨境生物多样性保护&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03825-2 Himalayan disasters demand biodiversity conservation across borders&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
+            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
+            &lt;p&gt;该文将喜马拉雅地区的自然灾害与跨境生物多样性保护直接关联，凸显了全球变化背景下保护科学中跨行政边界协调的紧迫性。其核心价值在于提示宏观生态学与保护实践需关注灾害事件对栖息地连通性和物种存续的冲击，并推动跨境保护优先区规划与监测合作。&lt;/p&gt;
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03825-2</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 干扰与气候驱动树木海拔迁移</title><link>https://www.nature.com/articles/s41586-026-11354-1</link><description>
+            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11354-1"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
+            &lt;p&gt;Disturbances and climate drive tree elevational shifts&lt;/p&gt;
+            &lt;h3&gt;【中文标题】&lt;/h3&gt;
+            &lt;p&gt;干扰与气候驱动树木海拔迁移&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11354-1 Climate change and natural disturbances are key drivers of tree abundance dynamics: warming tends to shift tree abundance upslope whereas major disturbances, such as wildfires and insect outbreaks, tend to shift it downslope, creating opposing pressures on tree species’ elevational redistribution.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表，2026年11月25日；doi:10.1038/s41586-026-11354-1。气候变化与自然干扰是树木多度动态的关键驱动因素：气候变暖倾向于使树木多度向高海拔迁移，而野火、虫害暴发等重大干扰则倾向于使其向低海拔迁移，从而对树种的海拔再分布形成方向相反的压力。&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
+            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
+            &lt;p&gt;该研究立足于生物地理与全球变化生态学尺度，揭示了气候变暖与自然干扰对树木海拔分布格局的相反驱动作用，为理解物种分布迁移的复合驱动机制、群落重构与山地生态系统保护管理提供了明确的宏观生态学价值。&lt;/p&gt;
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11354-1</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 过去泥炭地排水造成的持久气候负担</title><link>https://www.nature.com/articles/s41586-026-11339-0</link><description>
+            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11339-0"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
+            &lt;p&gt;An enduring climatic burden from past peatland drainage&lt;/p&gt;
+            &lt;h3&gt;【中文标题】&lt;/h3&gt;
+            &lt;p&gt;过去泥炭地排水造成的持久气候负担&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11339-0 Reconstruction of radiative forcing resulting from worldwide peatland drainage over the past two centuries reveals a persistent net warming effect caused by the dominant forcing of drainage-induced CO2 emissions over that of avoided CH4 emissions.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表，2026年11月25日；doi:10.1038/s41586-026-11339-0。通过重建过去两个世纪全球泥炭地排水所产生的辐射强迫，揭示出排水导致的CO2排放这一主导强迫超过了避免的CH4排放，从而造成持久的净增温效应。&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
+            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
+            &lt;p&gt;该研究将泥炭地排水的碳循环后果置于全球气候强迫的宏观尺度上量化，明确了历史人为干扰的长期气候遗留效应，对全球变化生态学中生态系统碳收支与气候反馈评估具有直接价值。其辐射强迫重建框架可启发保护科学中针对退化生态系统的恢复优先区规划与长期监测设计。&lt;/p&gt;
+            </description><guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11339-0</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 登革热以惊人速度在全球暴发</title><link>https://www.nature.com/articles/d41586-026-03813-6</link><description>
+            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03813-6"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
+            &lt;p&gt;Dengue has exploded globally with shocking speed&lt;/p&gt;
+            &lt;h3&gt;【中文标题】&lt;/h3&gt;
+            &lt;p&gt;登革热以惊人速度在全球暴发&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03813-6 The number of recorded cases of the mosquito-borne disease worldwide rose by a factor of 34 over 34 years.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》，在线发表：2026年11月25日；doi:10.1038/d41586-026-03813-6 这种由蚊虫传播的疾病在全球的记录病例数在34年间增长了34倍。&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
+            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
+            &lt;p&gt;该研究揭示了蚊媒传染病在全球尺度上的暴发格局与时间趋势，属于全球变化与公共卫生保护科学范畴，对理解气候变暖与人为干扰下病媒生物种群扩张、疾病传播风险的空间格局及监测预警具有明确价值。&lt;/p&gt;
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03813-6</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[5分][Nature] 布冈夜蛾可利用内部地磁罗盘进行迁徙</title><link>https://www.nature.com/articles/d41586-026-03693-w</link><description>
+            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03693-w"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
+            &lt;p&gt;Bogong moths can migrate using an internal geomagnetic compass&lt;/p&gt;
+            &lt;h3&gt;【中文标题】&lt;/h3&gt;
+            &lt;p&gt;布冈夜蛾可利用内部地磁罗盘进行迁徙&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03693-w Australian migratory moths navigate long distances, in part owing to a stellar ‘compass’. It transpires that they have another compass that detects the inclination, or angle, of Earth’s magnetic field lines and that probably relies on a light-dependent quantum-mechanical mechanism similar to the one found in night-migratory songbirds.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表，2026年11月25日；doi:10.1038/d41586-026-03693-w。澳大利亚迁徙性蛾类能够长距离导航，部分依赖星空“罗盘”。研究发现它们还拥有另一种罗盘，可探测地球磁场磁力线的倾角（或角度），并且很可能依赖一种光依赖的量子力学机制，类似于夜行迁徙鸣禽中所发现的机制。&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
+            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 5 / 5&lt;/p&gt;
+            &lt;p&gt;该研究揭示了昆虫长距离迁徙导航中地磁倾角罗盘的存在，拓展了动物行为学与移动生态学中关于多重导航线索整合的认识；其与鸟类磁感应机制的类比，为跨类群比较迁徙行为与感官生态学提供了新视角，并有助于理解迁徙物种对地磁场环境的适应与保护需求。&lt;/p&gt;
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03693-w</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 拯救尼泊尔野生兰花——影像记录</title><link>https://www.nature.com/articles/d41586-026-03475-4</link><description>
+            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03475-4"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
+            &lt;p&gt;Saving Nepal’s wild orchids — in photos&lt;/p&gt;
+            &lt;h3&gt;【中文标题】&lt;/h3&gt;
+            &lt;p&gt;拯救尼泊尔野生兰花——影像记录&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03475-4 Prized for their ornamental and medicinal value, hundreds of orchids are illegally harvested and sold each year. Now, conservationist Reshu Bashyal is leading an effort to protect them.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表，2026年11月25日；doi:10.1038/d41586-026-03475-4。兰花因其观赏和药用价值而备受珍视，每年有数百株兰花被非法采挖和出售。如今，自然保护主义者Reshu Bashyal正牵头开展保护这些兰花的行动。&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
+            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
+            &lt;p&gt;该报道聚焦于非法采挖与贸易驱动下的植物保护实践，属于保护科学中的就地保护与社区保护行动范畴，展示了以影像记录和公众倡导推动濒危植物保护的路径。对宏观保护生物学而言，其价值在于揭示小规模、高价值野生植物资源面临的采集压力及非政府主导的保护干预模式，可为保护优先区规划与监测倡导策略提供案例参考。&lt;/p&gt;
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03475-4</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item><item><title>[4分][Nature] 印度尼西亚毁灭性野火后猩猩面临黯淡未来</title><link>https://www.nature.com/articles/d41586-026-03828-z</link><description>
+            &lt;p&gt;&lt;strong&gt;来源期刊：&lt;/strong&gt; Nature&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03828-z"&gt;查看论文原文网页&lt;/a&gt;&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原标题】&lt;/h3&gt;
+            &lt;p&gt;Orangutans face bleak future after Indonesia’s devastating wildfires&lt;/p&gt;
+            &lt;h3&gt;【中文标题】&lt;/h3&gt;
+            &lt;p&gt;印度尼西亚毁灭性野火后猩猩面临黯淡未来&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【英文原文摘要】&lt;/h3&gt;&lt;p&gt;Nature, Published online: 26 November 2026; doi:10.1038/d41586-026-03828-z The super El Niño intensified Indonesian fires, which ravaged the habitat of the critically endangered Bornean orangutan.&lt;/p&gt;&lt;h3&gt;【中文摘要翻译】&lt;/h3&gt;&lt;p&gt;《自然》在线发表，2026年11月26日；doi:10.1038/d41586-026-03828-z。超级厄尔尼诺现象加剧了印度尼西亚的火灾，大火摧毁了极度濒危的婆罗洲猩猩的栖息地。&lt;/p&gt;
+            &lt;hr/&gt;
+            &lt;h3&gt;【生态/进化/环境借鉴价值与启发】&lt;/h3&gt;
+            &lt;p&gt;&lt;strong&gt;相关度评分：&lt;/strong&gt; 4 / 5&lt;/p&gt;
+            &lt;p&gt;该报道将全球气候异常（超级厄尔尼诺）与人为野火干扰联系起来，揭示了极端气候事件对极度濒危大型灵长类栖息地的直接冲击，为全球变化背景下保护优先区规划与栖息地连通性管理提供了现实案例，也凸显了气候—火灾—物种濒危之间的级联生态效应。&lt;/p&gt;
+            </description><guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03828-z</guid><pubDate>Mon, 30 Nov 2026 06:55:04 +0000</pubDate></item></channel></rss>
